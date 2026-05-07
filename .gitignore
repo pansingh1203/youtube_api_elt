@@ -1,0 +1,7 @@
+.yt/
+__pycache__/
+.env
+logs/
+.vscode/
+nouse/
+code
